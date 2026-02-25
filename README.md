@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Aura - AI Wellness Assistant
 
 Aura is a sophisticated, AI-powered wellness assistant designed to support the unique challenges faced by healthcare professionals. It serves as a personal companion to help monitor stress, prevent burnout, and provide instant access to mental health tools and supportive micro-interventions.
@@ -88,3 +89,7 @@ The application features a complete, self-contained "dummy" authentication flow.
 ### Admin Portal
 
 1.  Navigate to the /admin route of the application (e.g., http://localhost:3000/#/admin).
+=======
+# Aura-Wellness
+Aura is a sophisticated, AI-powered wellness assistant designed to support the unique challenges faced by healthcare professionals. It serves as a personal companion to help monitor stress, prevent burnout, and provide instant access to mental health tools and supportive micro-interventions
+>>>>>>> e2c88b2a7d868c4e21303e73f6a0f1e10c3de406
